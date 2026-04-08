@@ -1,0 +1,1 @@
+Đổi tên video của bạn thành video.mp4 và đặt vào thư mục public.
